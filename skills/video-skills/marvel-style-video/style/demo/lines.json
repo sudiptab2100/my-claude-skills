@@ -1,0 +1,9 @@
+[
+ {"id": "L1", "text": "Just a shepherd boy.", "voice": "am_onyx", "speed": 0.84},
+ {"id": "L2", "text": "No armor.", "voice": "am_onyx", "speed": 0.9},
+ {"id": "L3", "text": "Against him, a giant in bronze.", "voice": "am_onyx", "speed": 0.82},
+ {"id": "L4", "text": "One stone.", "voice": "am_onyx", "speed": 0.78},
+ {"id": "L5", "text": "One sling.", "voice": "am_onyx", "speed": 0.78},
+ {"id": "L6", "text": "The giant fell.", "voice": "am_onyx", "speed": 0.8},
+ {"id": "L7", "text": "Years later, that boy became king.", "voice": "am_onyx", "speed": 0.9}
+]

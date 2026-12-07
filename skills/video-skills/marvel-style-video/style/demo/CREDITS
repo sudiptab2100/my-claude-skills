@@ -1,0 +1,40 @@
+CREDITS: "One Stone", a demo of the Marvel Style
+
+Everything in the picture is drawn in code (Canvas 2D + a WebGL2 finishing pass). No image or video generation, no stock footage.
+
+Story
+- David and Goliath (1 Samuel 17), public domain. The shepherd boy and the giant are original drawings, not
+  likenesses of any existing artwork or character.
+
+Type
+- Merriweather, by Sorkin Type (The Merriweather Project Authors), SIL Open Font License 1.1, fonts/OFL-Merriweather.txt.
+  Source: https://github.com/google/fonts/tree/main/ofl/merriweather (instanced at weight 850, Latin subset)
+- Anton, by Vernon Adams (The Anton Project Authors), SIL Open Font License 1.1, fonts/OFL-Anton.txt.
+  Source: https://github.com/google/fonts/tree/main/ofl/anton (Latin subset)
+- Nunito, by Vernon Adams, Cyreal and Jacques Le Bailly (The Nunito Project Authors), SIL Open Font License 1.1,
+  fonts/OFL-Nunito.txt. Source: https://github.com/google/fonts/tree/main/ofl/nunito (instanced at weight 800, Latin subset)
+
+Voice
+- Narration: Kokoro-82M (ONNX, kokoro-onnx), voice am_onyx, Apache License 2.0. https://github.com/thewh1teagle/kokoro-onnx
+- Speech check: faster-whisper (MIT) with the Whisper small.en model (MIT).
+
+Music (an original score)
+- Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library
+  (Versilian Studios). Instruments: cellos, cellos spiccato, contrabass, violas, violins, violins tremolo, horn,
+  horn staccato, trombone, trombone staccato, tuba, tuba staccato, timpani, gran cassa, crash cymbal.
+- Sub pulses, ticks, the riser, the braam growl and the impact drop: synthesised with numpy.
+
+Sound effects
+- All synthesised procedurally (wind, camp murmur, fire, armour, whooshes, the sling, the impact, the ring, the
+  landing, cloth), with helpers from Lemo-Opuscar's sfx.py (MIT).
+
+Code
+- Render, mux, subtitle and check tools: Lemo-Opuscar core/ (MIT, Copyright (c) LemoLab), https://github.com/lemomo-ai/lemo-opuscar
+- js/post.js adapts the bloom pyramid of the Zelva Studio Style's post.js, itself adapted from 80s Cel Anime's
+  post.js (MIT, Copyright (c) LemoLab, Lemo-Opuscar). js/flat.js's multiplane camera follows the Zelva Studio
+  Style's cam.js; its flat-shape approach comes from Scale Zoom Explainer (MIT, Lemo-Opuscar).
+
+Style reference (grammar only, nothing copied)
+- Three vertical explainer reels by The Simple Explainer (Instagram) were analysed for palette, lighting, type,
+  pacing, camera and sound grammar (research/ANALYSIS.md). No characters, drawings, scripts, music or logos were
+  taken, and none of the comic characters those reels discuss appear in this film.

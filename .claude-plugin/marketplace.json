@@ -13,6 +13,14 @@
         "name": "Sudipta Basak"
       },
       "source": "./skills/marvel-universe-characters"
+    },
+    {
+      "name": "marvel-style-video",
+      "description": "Make narrated hero-lore shorts in Marvel Style, a Lemo-Opuscar style: vertical films drawn in code, flat geometric figures in a dark, cinematic world. Needs the lemo-opuscar plugin.",
+      "author": {
+        "name": "Sudipta Basak"
+      },
+      "source": "./skills/video-skills/marvel-style-video"
     }
   ]
 }
