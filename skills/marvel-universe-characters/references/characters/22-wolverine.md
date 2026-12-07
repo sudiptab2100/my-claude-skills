@@ -1,0 +1,75 @@
+# 22. Wolverine — Logan / James Howlett
+
+Group: From other universes (20–22). For where these characters come from and group-wide notes, see [other-universes.md](../groups/other-universes.md).
+
+- **Version:** Hugh Jackman.
+  - Latest: *Deadpool & Wolverine* (2024). He is the "worst Wolverine" variant from a universe where mutants were wiped out (Marvel Database: Earth-TRN1400), wearing the comic-style yellow-and-blue suit. He now lives on Earth-10005.
+  - Earlier: the Fox X-Men films (2000–2017), ending with the aged Logan of *Logan* (2017).
+  - Young James Howlett: Troye Sivan (*X-Men Origins: Wolverine*, 2009).
+- **In Doomsday:** PROMO/RUMOR.
+  - He appeared in a pre-recorded video with Reynolds at D23 (15 Aug 2026), and shares the WGA writing credit.
+  - The Playlist says he is "officially joining"; Digital Spy says it isn't official.
+  - He is not in the trailers or the MCU Wiki cast list. Which Wolverine, and which costume, is unknown.
+- **Height & weight:**
+  - Character (official, comics): 5'3" (160 cm), 195 lb (88 kg), or 300 lb with his adamantium skeleton. Marvel Database lists the film variant at 6'3".
+  - Actor: 6'1½" (186.7 cm) on celebheights (6'2" at peak). Jackman says 6'2"; Wikipedia says 6'3".
+  - On screen: a tall Wolverine. *Deadpool & Wolverine* even jokes with a comics-height 5'3" variant (body double Luke Bennett).
+- **Body & build:**
+  - Tall, lean and heavily muscled, unlike the short, stocky comics Logan.
+  - Hunched, coiled and predatory; the claws-out lunge is his signature pose.
+  - *Logan* (2017): older, battered, scarred and arthritic.
+- **Face:**
+  - Angular and square-jawed, with a heavy brow and a permanent scowl.
+  - Mutton-chop sideburns blend into stubble.
+  - Eye colour: brown (Fox X-Men Wiki), hazel (MCU Wiki) or blue (comics).
+  - *Logan*: lined, bearded and scarred; wears reading glasses.
+- **Hair:** Dark brown (black in comics), thick, swept up and back into two pointed "wings". In *Logan*: shaggy and greying.
+- **Normal (civilian) attire:**
+  - Staples: tank tops, flannel shirts, jeans and leather jackets (from general film knowledge), plus his military dog tags (verified, numbered 45825233-T78).
+  - *The Wolverine*: living rough in the woods.
+  - *Logan*: a limo chauffeur in a black suit.
+  - *Deadpool & Wolverine*: scruffy civilian clothes over the yellow suit, which he wears under everything.
+- **Super-hero / battle attire:**
+  - Latest (*Deadpool & Wolverine*): a yellow-and-blue comic suit, modelled on *X-Men: The Animated Series* and *Astonishing X-Men* with 1970s touches. Cyclops gave it to him, and he refused to wear it while the X-Men were alive.
+    - A cowl with two tall pointed "ears", stored in a neck pocket.
+    - Gloves with claw holes.
+    - Battle damage builds through the film: sleeves and shoulder pads are torn off, then the chest piece and gloves are shredded. By the end only the trousers and cowl survive; merch confirms the sleeveless finale look.
+  - Earlier: black leather X-Men uniforms with yellow or orange trim (2000–2006); *Days of Future Past* armour over blue and yellow.
+  - Other *Deadpool & Wolverine* variants: a brown-and-tan suit, "Patch" (eyepatch and white tuxedo) and an Age of Apocalypse look.
+- **Powers & abilities:**
+  - Powers:
+    - Healing factor: gunshots and stab wounds close in seconds; he and Deadpool fight for hours.
+    - Slowed aging and resistance to disease and toxins.
+    - Superhuman strength, agility and stamina; animal-keen smell and hearing.
+    - Three adamantium-coated claws, about 12 in long, in each forearm, and an adamantium-laced skeleton.
+    - Berserker rage.
+  - Skills: elite hand-to-hand fighter, acrobat, tracker and soldier. (comics) Many martial arts; multilingual.
+  - Gear & weapons: the claws, his suit and cowl, dog tags; a katana (*The Wolverine*, *Logan*) and a power-boosting serum (*Logan*).
+  - Weaknesses:
+    - Superheated adamantium (the Silver Samurai), magnetism (Magneto), decapitation and oxygen deprivation.
+    - *Logan*: adamantium poisoning and a failing healing factor bring aging and scars.
+    - (comics) the Muramasa blade.
+  - On screen:
+    - Silver metal claws burst from between the knuckles with a "snikt".
+    - Before the adamantium they were bone claws (*X-Men Origins*).
+    - No glow; wounds close and he roars in rage.
+- **As a kid:** Troye Sivan plays young James Howlett in *X-Men Origins: Wolverine* (2009), set in 1845 Canada.
+  - He is a sickly boy in bed until bone claws burst from his knuckles and he kills Thomas Logan. His exact look isn't documented.
+  - (comics) In *Wolverine: Origin* (2001) he is a frail, sickly, allergy-prone boy on the Howlett estate in Alberta, Canada; his claws first pop from the backs of his hands.
+- **One-line visual summary:** Feral, wiry-muscled brawler: dark hair swept into two points, mutton-chop sideburns, permanent scowl; yellow-and-blue suit with a pointed-ear cowl; three gleaming silver claws from each fist; hunched, coiled stance.
+- **Sources:**
+  - https://theplaylist.net/avengers-doomsday-hugh-jackman-ryan-reynolds-wolverine-deadpool-d23-20260815-20260815/
+  - https://www.digitalspy.com/movies/trailers/a73436901/avengers-doomsday-hugh-jackman-new-trailer/
+  - https://marvelcinematicuniverse.fandom.com/wiki/Wolverine
+  - https://marvelcinematicuniverse.fandom.com/wiki/Wolverine_Suit
+  - https://xmenmovies.fandom.com/wiki/Wolverine
+  - https://marvel.fandom.com/wiki/James_Howlett_(Earth-TRN1400)
+  - https://en.wikipedia.org/wiki/Logan_(film_character)
+  - https://en.wikipedia.org/wiki/X-Men_Origins:_Wolverine
+  - https://www.celebheights.com/s/Hugh-Jackman-144.html
+
+## Verification notes
+
+- His Doomsday appearance is unconfirmed. If he is used, default to his *Deadpool & Wolverine* look.
+- Jackman's height: 6'1½"–6'2" (celebheights, his own statement) vs 6'3" (Wikipedia, Marvel Database film entry).
+- Unverified: civilian garments.

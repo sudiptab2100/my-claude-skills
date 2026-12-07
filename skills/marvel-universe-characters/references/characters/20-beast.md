@@ -1,0 +1,73 @@
+# 20. Beast — Dr. Henry "Hank" McCoy
+
+Group: From other universes (20–22). For where these characters come from and group-wide notes, see [other-universes.md](../groups/other-universes.md).
+
+- **Version:** Kelsey Grammer as the adult Beast.
+  - *X-Men: The Last Stand* (2006) and a *Days of Future Past* cameo (2014).
+  - An all-CG alternate-universe Beast in *The Marvels* mid-credits scene (2023), built by ILM from scans of Grammer.
+  - Young Hank: Nicholas Hoult (*X-Men: First Class* 2011 → *Dark Phoenix* 2019). Human-form cameo: Steve Bacic (*X2*).
+- **In Doomsday:** CONFIRMED in the official cast. An official Marvel still published by EW (Nov 2026) shows Cyclops, Beast and Shang-Chi. PROMO: Hot Toys, Hasbro Marvel Legends and Funko figures (Oct 2026). He was not in the first trailer.
+- **Height & weight:**
+  - Character (official, comics): 5'11" (180 cm), 402 lb (182 kg). The films give no stats.
+  - Actors (celebheights): Grammer 6'0" (182.9 cm; 6'1" at peak), Hoult 6'2½" (189.2 cm), Bacic 6'1".
+  - On screen: reads bigger than the actor; sources call him "burly" (MCU Wiki) and "hulking" (EW). The 1/6-scale Hot Toys figure (about 32.5 cm) implies about 6'5" (inference only).
+- **Body & build:**
+  - Broad, barrel-chested, long-armed and ape-like, furred head to toe, with huge hands and feet (Hoult's version has prehensile feet).
+  - Loping and forward-leaning. He hangs upside-down from a ceiling to read (*The Last Stand*) and walks on his hands.
+  - Gentle and professorial until provoked, then a berserker.
+  - PROMO: the Doomsday figures are fully flocked (furry).
+- **Face:**
+  - Blue fur over a broad, heavy-browed, leonine (cat-like) face with a wide beast-like nose, protruding fangs and pointed ears.
+  - The CG *Marvels* version kept Grammer's likeness, with a broader forehead and a more bestial nose and teeth.
+  - PROMO: Hot Toys' Doomsday head recreates the *Last Stand* make-up look, with an "intellectual expression" and facial fur.
+  - Eye colour is disputed: blue (MCU Wiki, Marvel Database) vs green in *The Last Stand* and yellow in *First Class* (Fox X-Men Wiki).
+- **Hair:** Blue, thick, swept straight back like a mane (PROMO: "swept-back blue hairstyle"). Brown in human form.
+- **Normal (civilian) attire:**
+  - *The Last Stand*: a tailored business suit, as U.S. Secretary of Mutant Affairs.
+  - PROMO: the Hasbro Doomsday figure comes with removable glasses and a tablet (scientist look).
+  - Hoult's human Hank: lab and office clothes (his glasses are unverified).
+  - His outfit in *The Marvels* is unverified.
+- **Super-hero / battle attire:**
+  - Doomsday (PROMO): bare furry torso, blue trousers and a yellow belt with an X-Men buckle. Rebecca Romijn told EW the X-Men are "much more comic-book accurate" this time.
+  - *The Last Stand*: a vintage X-Men suit. A black leather jacket cut off at the shoulders, with yellow shoulder stripes and a big yellow X on the right breast, over black leather trousers.
+  - *First Class*: a blue-and-yellow flight suit with short sleeves and shorts.
+  - *Apocalypse*: sleeveless and barefoot, with black armour plates and yellow highlights over blue fabric, plus gauntlets and shin guards.
+  - *Dark Phoenix*: dark blue with a yellow X, no boots.
+- **Powers & abilities:**
+  - Powers:
+    - Superhuman strength (about 1 ton, rising to about 10 tons after his serum backfired), speed (bursts of about 40 mph), agility, reflexes and durability.
+    - Claws and fangs; prehensile feet (*First Class*).
+    - (comics) Lifts up to about 25 tons; heightened senses and faster healing.
+  - Skills: genius polymath who entered Harvard at 15 (genetics, biochemistry, engineering).
+    - Built the prototype Cerebro and the Blackbird/X-Jet, and flies it.
+    - Diplomat and savage close-quarters fighter.
+  - Gear & weapons: mutation-regulating serums (one let Xavier walk), the X-Jet; PROMO adds glasses and a tablet.
+  - Weaknesses:
+    - His own serum backfired and turned him blue.
+    - Leech's power reverts him to human (*The Last Stand*).
+    - Temper and berserker rage.
+  - On screen:
+    - No beams or glows; pure physicality (leaps, flips, hand-walking, roaring melee).
+    - The fur was roughly 3-hour practical make-up in *The Last Stand* and full CG in *The Marvels*. How Doomsday does it is unverified.
+- **As a kid:** No live-action or animated depiction.
+  - (comics) Born in Dunfee, Illinois, with oversized hands and feet and unusual strength and agility.
+  - As a boy he accidentally crushed his uncle's hand and took gadgets apart. He was shunned, then became a football star (*X-Men Unlimited* #10, *X-Men Origins: Beast* #1).
+- **One-line visual summary:** Hulking blue-furred man-beast: broad leonine face, fangs, pointed ears, swept-back blue mane, glasses; bare furry torso, blue trousers, yellow X-belt; gentle professorial gaze, barrel chest, huge clawed hands.
+- **Sources:**
+  - https://en.wikipedia.org/wiki/Avengers:_Doomsday
+  - https://ew.com/james-marsden-cyclops-comic-accurate-avengers-doomsday-exclusive-12275413
+  - https://www.toy-people.com/en/?p=115460
+  - https://bleedingcool.com/collectibles/marvel-legends-avengers-doomsday-marvels-beast-figure-revealed/
+  - https://marvelcinematicuniverse.fandom.com/wiki/Beast
+  - https://xmenmovies.fandom.com/wiki/Beast
+  - https://xmenmovies.fandom.com/wiki/X-Uniforms
+  - https://beforesandafters.com/2023/12/06/heres-how-beast-was-made-for-that-end-credits-scene-in-the-marvels/
+  - https://marvel.fandom.com/wiki/Henry_McCoy_(Earth-616)
+  - https://www.celebheights.com/s/Kelsey-Grammer-1046.html
+
+## Verification notes
+
+- Eye colour is disputed (see Face).
+- Whether Doomsday's Beast is practical make-up or CG is unverified.
+- His universe is labelled inconsistently across sources.
+- Unverified: Hoult's glasses.

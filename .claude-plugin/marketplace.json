@@ -1,0 +1,18 @@
+{
+  "name": "my-claude-skills",
+  "description": "Agent skills by Sudipta Basak",
+  "owner": {
+    "name": "Sudipta Basak",
+    "url": "https://github.com/sudiptab2100"
+  },
+  "plugins": [
+    {
+      "name": "marvel-universe-characters",
+      "description": "Look book for the 26 Marvel characters in an Avengers: Doomsday script: face, hair, outfits, build, height, powers and childhood look, with sources.",
+      "author": {
+        "name": "Sudipta Basak"
+      },
+      "source": "./skills/marvel-universe-characters"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+# 26. Doctor Doom — Victor von Doom, King of Latveria
+
+Group: Villains (23–26). For the villains' Doomsday status and group-wide notes, see [villains.md](../groups/villains.md).
+
+- **Script note:** "Robert Downey Jr." in the script is the actor, not a character. The "stranger in a green cloak holding a metal mask" is Doom.
+- **Version:** Robert Downey Jr. as Earth-828's Victor von Doom (the Fantastic Four's universe).
+  - SDCC reveal (27 Jul 2024): Downey Jr. in a green hooded cloak, holding Doom's mask, then unmasked ("New mask, same task").
+  - *First Steps* mid-credits (uncredited): the hooded, green-cloaked stranger with his metal mask off, sitting with young Franklin; the viewer never sees his face.
+  - Per the MCU Wiki:
+    - An *Avengers: Endgame* "Encore" version (Sep 2026): he forges his mask and collects Banner.
+    - A *VisionQuest* mid-credits scene (Nov 2026): he revives Wanda.
+    - A mention in *Spider-Man: Brand New Day*.
+- **In Doomsday:**
+  - CONFIRMED: full-armour Doom in the first trailer (Jul 2026), the D23 "special look" (Aug), the final trailer (Nov) and TV spots.
+  - PROMO: posters (Doom before green stained glass), Hot Toys, Funko, Hasbro and Iron Studios merch, cinema statues, comic variant covers.
+  - RUMOR: leaks that his family died in an experiment. The Russo brothers have said he "lost a child".
+- **Height & weight:**
+  - Character (official, comics): 6'2" (188 cm), 225 lb (102 kg); in armour 6'7" (201 cm), 415 lb (188 kg). No MCU figures.
+  - Actor: 5'7¾" (172 cm) (celebheights; he is known to wear lifts).
+  - On screen: no figure stated. Armour, hood and framing appear to create his stature (inference).
+- **Body & build:** Armoured, rigid and regal.
+  - He sits on a throne before green stained-glass windows, stops Thor's axe with one raised hand, and seems to fly and land.
+  - Downey Jr. plays him with a deliberately un-Stark voice and, since Doom stays masked, acts through his eyes.
+- **Face:** Never officially shown. Marvel's own copy says no one knows what he hides behind the mask, and Chris Evans says he wears it "the whole time".
+  - A late-Nov 2026 TV spot glimpses pale, scarred skin through the eye slits (SlashFilm), but Aug 2026 merch shows little scarring around the eyes and mouth. These conflict.
+  - Eyes listed as green (wikis), probably a magic glow; natural colour unconfirmed.
+  - "Unmasked" merch headlines refer to a comics-based *Secret Wars* figure, not the MCU face.
+- **Hair:** Never seen; hidden under the hood. (comics) Brown.
+- **Normal (civilian) attire:** No everyday clothes shown. Instead there is a regal "diplomatic" second costume (the *First Steps* mid-credits look; on display at D23):
+  - A smooth, polished mask with fewer segments.
+  - A smoother, muted-green cloak and hood, with no shoulder emblems.
+  - The armour hidden under regal wear.
+  - "Lord Doom" merch (Funko, Hasbro) adds a dark-green hooded cloak with gold buttons and chains, a wide belt, a Latverian crest and grey trousers. It is disputed whether this is a third film costume (The Direct) or scrapped concept art (ScreenRant).
+- **Super-hero / battle attire:** The main Doomsday armour, from trailers, promo art and statues:
+  - Engraved silver plate armour with Latverian-style patterns, over chainmail.
+  - A green hood and cloak held by shoulder clasps, reportedly shaped like Thor's hammer and Captain Marvel's star.
+  - A silver, comic-accurate mask with narrow eye slits. The hood is usually up (one statue is hoodless, arms crossed).
+  - Rune-etched gloves with leather panels; flexible dark fabric trousers and tunic.
+  - A chunky leather belt with a square, ornate gold buckle (redesigned for CinemaCon 2026) and a bronze-tinted plate above it.
+  - Weathered plates.
+- **Powers & abilities:**
+  - Powers: sorcery.
+    - Teleports in a flicker of electronics, leaving green runes (*Endgame* Encore).
+    - Turns Banner into the Hulk (Encore); telekinesis and resurrection (*VisionQuest*).
+    - Doomsday trailers/spots: a green energy beam into Thor, stopping Stormbreaker, raising Sentinels, apparent flight, and magic that slams his mask back on when Magneto tries to tear it off.
+    - (comics) A top-tier sorcerer; his armour gives super-strength, flight and weapons.
+  - Skills: genius scientist and inventor ("smartest guy in every room") and absolute ruler. (comics) Trained by Tibetan monks and Morgan le Fay.
+  - Gear & weapons: the armour and mask, a book of spells, rune glyphs, Sentinels, and masked Latverian witches (in green, orange and purple).
+  - Weaknesses: none shown; ego and grief (the Russos call him "profoundly damaged").
+  - On screen: everything green, from glowing floor glyphs and rune-lit plates and eyes to beams, portals and tendrils from the hood.
+- **As a kid:** No child Doom in the MCU; a tapestry of a woman and child, and Malachi von Doom, hint at his family.
+  - (comics) Born in a Romani camp near Haasenstadt, Latveria, to the healer Werner and the sorceress Cynthia, who died after a deal with Mephisto. Sources say he was four, or a baby.
+  - His father froze to death fleeing the baron (*Books of Doom*).
+  - A brown-haired, brown-eyed boy in humble Romani clothing (art details unverified).
+- **One-line visual summary:** Armoured sorcerer-king in engraved silver plate and a green hooded cloak with shoulder clasps; riveted silver mask with narrow eye slits; rune-etched gloves; green energy glowing; face never seen.
+- **Sources:**
+  - https://marvelcinematicuniverse.fandom.com/wiki/Doctor_Doom
+  - https://marvelcinematicuniverse.fandom.com/wiki/Doctor_Doom%27s_Armor
+  - https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)
+  - https://en.wikipedia.org/wiki/Avengers:_Doomsday
+  - https://www.empireonline.com/movies/news/avengers-doomsday-doctor-doom-worth-being-scared-of-exclusive/
+  - https://thedirect.com/article/avengers-doomsday-doctor-doom-costume-redesign-photos
+  - https://thedirect.com/article/avengers-doomsday-doctor-doom-second-costume-photos
+  - https://thedirect.com/article/avengers-doomsday-merch-doctor-doom-third-costume
+  - https://www.slashfilm.com/2329265/avengers-doomsday-tv-spot-rdj-doctor-doom-scarred-face/
+  - https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-merchandise-leads-to-questions-about-the-extent-of-doctor-dooms-facial-scars-a229162
+  - https://screenrant.com/doctor-doom-full-design-avengers-doomsday-marvel/
+  - https://www.ign.com/articles/avengers-doomsday-doctor-doom-alternate-costume-figure
+  - https://d23.com/marvel-studios-announces-the-return-of-robert-downey-jr-in-avengers-doomsday-among-other-san-diego-comic-con-highlights/
+  - https://www.celebheights.com/s/Robert-Downey-Jr-523.html
+
+## Verification notes
+
+- The TV-spot scarring conflicts with the merch.
+- Whether "Lord Doom" is a film costume or concept art is disputed.
+- The shoulder-clasp emblems are reported, not confirmed by Marvel.

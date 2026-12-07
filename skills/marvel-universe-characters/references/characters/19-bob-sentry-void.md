@@ -1,0 +1,72 @@
+# 19. Bob — Robert "Bob" Reynolds / Sentry / The Void
+
+Group: New Avengers (14–19). For the team's history, the Doomsday team suits and group-wide notes, see [new-avengers.md](../groups/new-avengers.md).
+
+- **Version:** Lewis Pullman, with Clayton Cooper as young Bob. Main MCU universe. Appears in *Thunderbolts\** (2025); in the post-credits scene, 14 months later, he avoids using his powers.
+- **In Doomsday:** CONFIRMED in the cast. Variety's CinemaCon report names Sentry among the New Avengers in the footage, but Gizmodo's July breakdown doesn't name him.
+  - PROMO: the press still, plus LEGO 76352 "New Avengers Tower", which has a caped Sentry minifigure and his room with a bean bag and milkshake.
+  - The MCU Wiki's Doomsday items list does not include the Sentry Suit.
+- **Height & weight:**
+  - Character (official): none for the MCU. (comics) 6'0", 194 lb (Marvel.com); 6'2", 200 lb as Sentry (Marvel Database).
+  - Actor: 5'11¾" (182.2 cm) on celebheights; 6'1" per Crop Magazine.
+  - On screen: an ordinary man's height. As the Void he becomes a giant floating shadow over Manhattan.
+- **Body & build:** Lean, slightly slumped and harmless-looking (unverified). An untrained but overwhelming fighter; as Sentry he stands tall or hovers.
+- **Face:**
+  - Boyish, soft features and fair skin (unverified).
+  - Eyes: blue (Marvel Database) or green (MCU Wiki); they shimmer gold when powered.
+  - Anxious and hangdog as Bob; serene and smug as Sentry.
+  - The Void is a pitch-black silhouette whose eyes are described as white, blank or glowing (sources differ).
+- **Hair:** Natural brown and unkempt.
+  - Dyed blond for Sentry (Valentina's idea; Ghost teases him about it).
+  - Black/shadow as the Void.
+  - Back to brown afterwards.
+- **Normal (civilian) attire:** Worn, plain clothes. When the Void is defeated his suit vanishes, leaving ordinary clothes (Marvel Database says they match his childhood clothes). Later he wears casual clothes around the Watchtower, reading and doing chores (details unverified).
+- **Super-hero / battle attire:**
+  - Sentry Suit (made by O.X.E.):
+    - Blue and golden-yellow with no visible zipper, in textured high-tech fabric.
+    - Angular black geometric lines emphasise the muscles.
+    - Dark-grey shoulder and neck panels form a semi-armoured collar.
+    - Metallic grey gauntlets with gold accents, a belt with an "S" logo, a long flowing blue cape, and dark-blue gold-lined boots.
+    - In-story materials: Kevlar, carbon and vibranium, chosen to be eye-catching and marketable.
+  - Void: the suit turns black.
+  - Doomsday: only the LEGO minifigure's cape is documented.
+- **Powers & abilities:**
+  - Powers: the golden Sentry serum, rated "a thousand exploding suns" in the O.X.E. files.
+    - Flight, near-invulnerability and super-speed.
+    - Super-strength: he tears off Bucky's arm and bends Walker's shield.
+    - Telekinesis and force fields; heat that boils water and melts guns.
+    - Touch telepathy that shows people their worst memory; a grip that can hold intangible Ghost; self-resurrection.
+  - The Void:
+    - A darkness wave turns people into shadow silhouettes on walls, and a shadow spreads across the city.
+    - Victims are trapped in "shame rooms", reliving their worst memory.
+  - Skills: none; he is untrained.
+  - Gear: the Sentry Suit and a kill switch.
+  - Weaknesses: an unstable psyche drives his power. The kill switch disables him only briefly, and the team defeats the Void through connection (a group hug).
+  - On screen:
+    - Golden shimmer in the eyes, flickering lights, motion blur and shockwaves.
+    - "Voiding" a person takes 1–2 frames; the director based the shadows on the Hiroshima shadows (Collider).
+  - (comics) "The power of a million exploding suns", including reality-warping.
+- **As a kid:** Clayton Cooper plays young Bob in the Void's "shame room", a recreation of his childhood home.
+  - His abusive father (Joshua Mikel) hits and taunts him, and his mother (Molly Carden) blames him.
+  - He hides in his attic bedroom, where Yelena finds him; Walker punches the recreated father on the way out.
+  - Look: a brown-haired boy in ordinary clothes (unverified).
+  - (comics) At 7 he cried for a year over the space dog Laika.
+- **One-line visual summary:** Lean, boyish man with tousled brown hair and anxious eyes; as Sentry, dyed-blond hair, golden-shimmering eyes and a gold-and-blue caped suit; as the Void, a floating pitch-black silhouette with pale eyes spreading shadow.
+- **Sources:**
+  - https://marvelcinematicuniverse.fandom.com/wiki/Sentry
+  - https://marvelcinematicuniverse.fandom.com/wiki/Sentry_Suit
+  - https://marvelcinematicuniverse.fandom.com/wiki/Reynolds_Residence
+  - https://marvelcinematicuniverse.fandom.com/wiki/Clayton_Cooper
+  - https://marvel.fandom.com/wiki/Robert_Reynolds_(Earth-199999)
+  - https://www.marvel.com/characters/sentry-robert-reynolds
+  - https://www.celebheights.com/s/Lewis-Pullman-7796.html
+  - https://collider.com/thunderbolts-the-void-explained-director-jake-schreier/
+  - https://www.lego.com/en-us/product/avengers-doomsday-new-avengers-tower-76352
+  - https://variety.com/2026/film/news/avengers-doomsday-trailer-robert-downey-jr-doctor-doom-1236719804/
+
+## Verification notes
+
+- General web search was rate-limited during research, so this entry rests mainly on the MCU Wiki, Marvel Database, Marvel.com, celebheights and trade press. Check his face and build against official stills.
+- Actor height: 5'11¾" (celebheights) vs 6'1" (Crop Magazine).
+- Eye colour: blue (Marvel Database) vs green (MCU Wiki). The Void's eyes: "blank" (MCU Wiki) vs "white pupils and teeth" (Marvel Database) vs "glowing" (Wikipedia).
+- The Sentry kill switch: wired into the suit (MCU Wiki) vs implanted in Bob (Marvel Database).

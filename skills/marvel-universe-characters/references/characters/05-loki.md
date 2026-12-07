@@ -1,0 +1,73 @@
+# 5. Loki — God of Mischief, now "God of Stories"
+
+Group: Heroes from the Avengers' Earth (1–8). For the main-timeline context and the Doomsday status table, see [avengers-earth.md](../groups/avengers-earth.md).
+
+- **Version:** Tom Hiddleston, as the 2012 Loki variant from *Loki* seasons 1–2 (2021–23). At the end of season 2 he sits on a throne at the End of Time, holding the multiverse's timelines together like a tree. This is not the original Loki that Thanos killed in *Infinity War*.
+- **In Doomsday:** CONFIRMED in the cast.
+  - The July 2026 trailer reportedly shows him in a TVA jacket, handing out a TVA card with a World Tree on it.
+  - The *Endgame* "Encore" re-release (Sep 2026) has him at Steve and Peggy's door in TVA clothes; Hiddleston says this may be a projection.
+  - PROMO: official posters (Oct and Nov 2026) show the God-of-Stories costume, and Hot Toys has a promo poster (Nov 2026).
+  - The Russo brothers promise "a new incarnation".
+- **Height & weight:**
+  - Character (official): (comics) 6'4", 525 lb; his in-show TVA file and the MCU entry say 6'2".
+  - Actor: 6'1¾" (187 cm).
+  - On screen: an inch or two shorter than Thor.
+- **Body & build:** Tall, lean and long-limbed, with an upright, theatrical posture; agile rather than bulky. His true Frost Giant form (blue skin, red eyes) appears only when touched by Frost Giant magic; he is immune to cold.
+- **Face:**
+  - Very pale; a long, narrow face with high cheekbones, strong straight brows and thin lips; clean-shaven.
+  - Blue eyes (green in the comics).
+  - A sly smirk.
+- **Hair:** Black (the actor dyes it), slicked straight back; shoulder-length in the early films, neater and shorter later (unverified).
+- **Normal (civilian) attire:** Rarely civilian.
+  - *The Avengers* (2012), Stuttgart: a dark suit before he magically switches into armour (colours unverified).
+  - *Loki* series: a TVA-issue jacket marked "Variant" over an office suit and tie.
+  - Disguises, e.g. as Odin in *Thor: Ragnarok*.
+- **Super-hero / battle attire:**
+  - Latest (God of Stories, *Loki* season 2 finale; on the Doomsday posters):
+    - A comic-inspired green cloak and a golden horned crown, in simpler, humbler materials than his old armour.
+    - Pleated, layered fabric that looks like remnants of shattered armour and flows as he moves (costume designer Christine Wada).
+  - Classic Asgardian armour (*Thor*, *The Avengers*): a green tunic under golden plates, a green cape and a tall, curved golden horned helmet (black leather underlayers unverified).
+  - Also: the TVA suit, and variants such as Sylvie's broken-horn crown and Classic Loki's comic-book costume.
+- **Powers & abilities:**
+  - Powers:
+    - Frost Giant strength, durability, speed, healing and immunity to cold.
+    - Illusions and duplicates, conjured daggers, telekinesis, green energy blasts, and shape-shifting/disguise.
+    - Mind control with the Scepter (*The Avengers*).
+    - Time-slipping (*Loki* season 2).
+    - As God of Stories he holds and weaves the branching timelines from his throne.
+    - (comics) Can take any form; strength of about 50 tons.
+  - Skills: genius schemer and escape artist; expert with knives and swords; pickpocket; speaks many languages. In season 2 he studies engineering for centuries.
+  - Gear & weapons: twin daggers, the Scepter, the Tesseract, the spear Gungnir, a TVA TemPad.
+  - Weaknesses:
+    - Far less durable than Thor, the Hulk or Thanos; relies on trickery.
+    - His time-slips are uncontrolled at first.
+    - As God of Stories he can't leave his throne.
+  - On screen:
+    - Green magic bolts and shimmer, and blue glow from the Scepter and Tesseract.
+    - Icy blue skin and red eyes in Frost Giant form.
+    - Duplicates vanish when touched, and time-slips look like reality glitching.
+    - Glowing, branching timelines around his throne.
+- **As a kid:**
+  - As a baby he is a blue Frost Giant infant whom Odin magically makes look Asgardian (*Thor*, 2011).
+  - Ted Allpress plays young Loki beside young Thor in a *Thor* flashback (look unverified).
+  - "Kid Loki" (Jack Veal), a child variant who rules a group of Lokis in the Void, appears in *Loki* season 1.
+    - The MCU Wiki gives him black hair and blue eyes; Marvel Database says brown and brown.
+    - He wears a small golden horned crown and green clothes (unverified).
+  - (comics) Kid Loki is 4'4", with black hair and green eyes.
+- **One-line visual summary:** Tall, lean, pale trickster with slicked-back black hair, blue eyes and a sly smirk, in layered green-and-gold robes, a green cloak and a golden horned crown, hands raised and casting green magic.
+- **Sources:**
+  - https://marvelcinematicuniverse.fandom.com/wiki/Loki
+  - https://marvelcinematicuniverse.fandom.com/wiki/God_Loki
+  - https://marvelcinematicuniverse.fandom.com/wiki/Kid_Loki
+  - https://marvel.fandom.com/wiki/Loki_Laufeyson_(Earth-616)
+  - https://thedirect.com/article/avengers-doomsday-photo-tom-hiddleston-god-loki-costume
+  - https://variety.com/2026/film/news/avengers-endgame-encore-new-scenes-doctor-doom-hulk-loki-1236873843/
+  - https://www.gamesradar.com/entertainment/marvel-movies/tom-hiddleston-explains-how-the-avengers-endgame-encore-ending-may-not-undo-lokis-tv-show-ending/
+  - https://fandomwire.com/tom-hiddlestons-god-of-stories-costume-made-many-mcu-crew-members-cry-while-shooting-loki-season-2-finale/
+  - https://www.celebheights.com/s/Tom-Hiddleston-448.html
+
+## Verification notes
+
+- Doomsday visuals come from secondary reporting (mostly The Direct and trade press).
+- Eye colour conflicts: blue (MCU) vs green (comics). Kid Loki: blue or brown.
+- In-universe height differs between the MCU (6'2") and the comics (6'4").
